@@ -3,12 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dr Dries Potgieter Strategy | Prime Design // Master Brand Kit 2.0</title>
+    <title>Dr Dries Potgieter Strategy | Prime Design // Strategic Vision</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
     
-    <!-- 1. The Configuration (The Engine) -->
     <script>
         tailwind.config = {
             theme: {
@@ -37,20 +36,18 @@
         }
     </script>
 
-    <!-- 2. Global Styles (The Smoothness) -->
     <style>
         html {
             scroll-behavior: smooth;
             scroll-padding-top: 100px;
         }
         body {
-            background-color: #f8fafc; /* slate-50 */
+            background-color: #f8fafc;
             color: #191919;
             overflow-x: hidden;
             -webkit-font-smoothing: antialiased;
         }
 
-        /* Impact Headline Styles */
         .impact-headline {
             font-weight: 900;
             text-transform: uppercase;
@@ -58,8 +55,7 @@
             line-height: 0.85;
         }
 
-        /* Shimmer Effect */
-        .animate-shimmer {
+        .shimmer-text {
             background-size: 200% auto;
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
@@ -67,15 +63,15 @@
             animation: shimmer 8s linear infinite;
         }
 
-        /* 3. The Liquid Glass Card Recipe */
+        /* Master Brand Kit: Liquid Glass Recipe */
         .liquid-card {
             position: relative;
             overflow: hidden;
             border-radius: 2.5rem;
             transition: all 500ms cubic-bezier(0.16, 1, 0.3, 1);
-            background: rgba(255, 255, 255, 0.4);
+            background: rgba(255, 255, 255, 0.45);
             backdrop-filter: blur(24px);
-            border: 1px solid rgba(255, 255, 255, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.65);
             box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.05);
             break-inside: avoid;
             display: flex;
@@ -87,7 +83,6 @@
             box-shadow: 0 12px 40px 0 rgba(31, 38, 135, 0.1);
         }
 
-        /* Refracting Edge */
         .liquid-card::before {
             content: "";
             position: absolute;
@@ -98,7 +93,6 @@
             z-index: 1;
         }
 
-        /* Specular Highlight */
         .liquid-card::after {
             content: "";
             position: absolute;
@@ -114,7 +108,6 @@
             z-index: 10;
         }
 
-        /* Custom Float Animations for Orbs */
         .orb-1 { animation: float-slow 15s ease-in-out infinite; }
         .orb-2 { animation: float-medium 18s ease-in-out infinite; }
         .orb-3 { animation: float-fast 20s ease-in-out infinite; }
@@ -136,14 +129,14 @@
 </head>
 <body class="selection:bg-pink-500/30">
 
-    <!-- 4. The Background Orbs (The Soul) -->
+    <!-- Background Atmosphere -->
     <div class="fixed inset-0 z-0 pointer-events-none overflow-hidden bg-slate-50 transform-gpu no-print">
         <div class="orb-1 absolute top-[-10%] right-[-10%] w-[800px] h-[800px] bg-blue-400/10 rounded-full blur-[100px] mix-blend-multiply"></div>
         <div class="orb-2 absolute bottom-[-10%] left-[-10%] w-[600px] h-[600px] bg-pink-400/10 rounded-full blur-[100px] mix-blend-multiply"></div>
         <div class="orb-3 absolute top-[30%] left-[20%] w-[500px] h-[500px] bg-purple-400/10 rounded-full blur-[100px] mix-blend-multiply"></div>
     </div>
 
-    <!-- 5. UI Elements: Primary Button -->
+    <!-- UI: Download Trigger -->
     <div class="fixed top-8 right-8 z-50 no-print">
         <button id="pdf-button" onclick="generatePDF()" class="px-10 py-5 bg-gradient-to-r from-pink-400 to-purple-500 text-white font-bold rounded-full hover:shadow-pink-400/50 hover:scale-105 transition-all shadow-lg flex items-center gap-3">
             <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -156,27 +149,27 @@
     <div id="strategy-content" class="relative z-10 min-h-screen">
         <div class="max-w-[1500px] mx-auto px-6 py-12">
             
-            <!-- Header Section -->
-            <div class="mb-24 break-after-page">
-                <header class="text-center py-10 mb-16">
-                    <p class="text-charcoal/40 font-bold tracking-[0.4em] uppercase text-[10px] mb-8">Strategised for Pretoria East Authority</p>
+            <!-- Hero Section -->
+            <div class="mb-24 flex flex-col items-center">
+                <header class="text-center py-6 mb-12">
+                    <p class="text-charcoal/40 font-bold tracking-[0.4em] uppercase text-[10px] mb-6">Strategised for Pretoria East Authority</p>
                     <h1 class="impact-headline text-5xl md:text-7xl text-charcoal mb-4">
                         DR DRIES <br>
-                        <span class="animate-shimmer">POTGIETER</span>
+                        <span class="shimmer-text">POTGIETER</span>
                     </h1>
-                    <div class="max-w-2xl mx-auto space-y-6">
-                        <p class="text-charcoal/60 text-xl font-medium leading-relaxed">
+                    <div class="max-w-2xl mx-auto space-y-4">
+                        <p class="text-charcoal/60 text-lg font-medium leading-relaxed">
                             A comprehensive 50-pillar visual roadmap integrating StoryBrand clarity with Holistic PCOS research.
                         </p>
-                        <div class="h-1.5 w-32 bg-gradient-to-r from-cyan-400 to-emerald-400 mx-auto rounded-full"></div>
-                        <h2 class="text-charcoal font-black italic text-xl tracking-tighter uppercase leading-none">Strategic Vision. Technical Excellence.</h2>
+                        <div class="h-1 w-24 bg-emerald-400 mx-auto rounded-full mb-2"></div>
+                        <h2 class="text-charcoal font-black italic text-lg tracking-tighter uppercase leading-none">Strategic Vision. Technical Excellence.</h2>
                     </div>
                 </header>
 
                 <!-- Category 1: Radical Clarity -->
-                <section>
+                <section class="w-full">
                     <div class="mb-12 flex items-center gap-6">
-                        <div class="h-12 w-1.5 bg-pink-400 rounded-full"></div>
+                        <div class="h-12 w-1.5 bg-pink-400 rounded-full shadow-lg shadow-pink-400/20"></div>
                         <div>
                             <h2 class="text-4xl font-bold text-charcoal tracking-tight">Radical Clarity</h2>
                             <p class="text-neutral-500 text-xs font-black uppercase tracking-[0.2em] mt-1">THEY ASK YOU ANSWER // TRANSPARENCY</p>
@@ -187,33 +180,33 @@
                             <div class="content-layer p-8 space-y-4">
                                 <div class="inline-block px-3 py-1 bg-gradient-to-r from-cyan-400 to-emerald-400 text-charcoal text-[9px] font-black uppercase rounded-full">Paid Ad</div>
                                 <h3 class="text-charcoal text-base font-black leading-tight">01. The Real Cost of IVF</h3>
-                                <p class="text-neutral-600 text-xs leading-relaxed">Radical transparency on financial planning. Eliminating the primary barrier by being the first to talk openly about IVF pricing in the Pretoria East area.</p>
+                                <p class="text-neutral-600 text-xs leading-relaxed">Radical transparency on financial planning. Eliminating the #1 barrier by being the first to talk openly about pricing in Pretoria East.</p>
                             </div>
                         </div>
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">02. Success Rates Honestly</h3><p class="text-neutral-600 text-[11px] leading-relaxed">Answering "What are my chances?" with data-driven reality. Using Sheridan's principle of being a teacher first, sales person second.</p></div></div>
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">03. "Am I Too Old?"</h3><p class="text-neutral-600 text-[11px] leading-relaxed">Addressing the #1 private fear for women over 35 with medical honesty and the specific advantages of specialist intervention.</p></div></div>
+                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">02. Success Rates Honestly</h3><p class="text-neutral-600 text-[11px] leading-relaxed">Answering the "What are my chances?" question with data-driven hope rather than sales fluff.</p></div></div>
+                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">03. "Am I Too Old?"</h3><p class="text-neutral-600 text-[11px] leading-relaxed">Addressing the #1 fear for women 35+ with scientific reality and the power of specialised care.</p></div></div>
                         <div class="liquid-card border-emerald-400/40 bg-emerald-50/20">
                             <div class="content-layer p-8 space-y-4">
                                 <div class="inline-block px-3 py-1 bg-gradient-to-r from-cyan-400 to-emerald-400 text-charcoal text-[9px] font-black uppercase rounded-full">Paid Ad</div>
-                                <h3 class="text-charcoal text-base font-black leading-tight">04. The Fence-Sitter Quiz</h3>
-                                <p class="text-neutral-600 text-xs leading-relaxed">A self-diagnostic engagement tool. Helping patients identify if their symptoms (PCOS, cycle irregularity) require immediate specialist attention.</p>
+                                <h3 class="text-charcoal text-base font-black leading-tight">04. The Quiz</h3>
+                                <p class="text-neutral-600 text-xs leading-relaxed">A self-diagnostic tool helping patients identify if their symptoms require immediate specialised attention.</p>
                             </div>
                         </div>
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">05. Why IVF Fails</h3><p class="text-neutral-600 text-[11px] leading-relaxed">Addressing the StoryBrand "Failure" quadrant. Discussing the pain of unsuccessful cycles to position the specialist as the guide through the storm.</p></div></div>
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">06. IVF vs ICSI</h3><p class="text-neutral-600 text-[11px] leading-relaxed">A detailed comparison to empower the Hero (patient) with technical knowledge, reducing the anxiety of the unknown lab process.</p></div></div>
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">07. Meds: The Side Effects</h3><p class="text-neutral-600 text-[11px] leading-relaxed">Honest preparation regarding bloating, mood changes, and physical fatigue. Building trust through proactive education on the difficult parts.</p></div></div>
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">08. Medical Aid Realities</h3><p class="text-neutral-600 text-[11px] leading-relaxed">Transparent guide to South African medical aid coverage (Discovery, GEMS, etc.) for fertility treatments and where out-of-pocket costs lie.</p></div></div>
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">09. Specialist vs GP</h3><p class="text-neutral-600 text-[11px] leading-relaxed">Positioning Authority. Explaining why routine gynaecology is different from specialized reproductive medicine for complex conception cases.</p></div></div>
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">10. First Consult Guide</h3><p class="text-neutral-600 text-[11px] leading-relaxed">A step-by-step walkthrough of what to expect at the Jochemus St clinic. Removing friction by familiarising the Hero with the environment.</p></div></div>
+                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">05. Why IVF Fails</h3><p class="text-neutral-600 text-[11px] leading-relaxed">The StoryBrand "Failure" quadrant. Addressing the pain of loss to show how we navigate the hurdles together.</p></div></div>
+                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">06. IVF vs ICSI</h3><p class="text-neutral-600 text-[11px] leading-relaxed">Comparing options to help the Hero make an informed decision without feeling overwhelmed.</p></div></div>
+                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">07. Meds: Side Effects</h3><p class="text-neutral-600 text-[11px] leading-relaxed">Total honesty about the physical toll. Removing surprises builds trust and compliance.</p></div></div>
+                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">08. Medical Aid Realities</h3><p class="text-neutral-600 text-[11px] leading-relaxed">A guide to what GEMS, Discovery, and others typically cover in the SA fertility landscape.</p></div></div>
+                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">09. Specialist vs GP</h3><p class="text-neutral-600 text-[11px] leading-relaxed">Explaining why a dedicated fertility specialist is necessary for complex cases like PCOS.</p></div></div>
+                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">10. First Consult Guide</h3><p class="text-neutral-600 text-[11px] leading-relaxed">Step-by-step walkthrough of the Jochemus St clinic. Lowering barriers by removing the unknown.</p></div></div>
                     </div>
                 </section>
             </div>
 
-            <!-- Page 2: The Plan + The Safe Harbour -->
-            <div class="mb-24 break-after-page">
+            <!-- Page 2: Guide's Plan + Safe Harbour -->
+            <div class="page-group mb-24">
                 <section class="mb-24">
                     <div class="mb-12 flex items-center gap-6">
-                        <div class="h-12 w-1.5 bg-blue-400 rounded-full"></div>
+                        <div class="h-12 w-1.5 bg-blue-400 rounded-full shadow-lg shadow-blue-400/20"></div>
                         <div>
                             <h2 class="text-4xl font-bold text-charcoal tracking-tight">The Guide's Plan</h2>
                             <p class="text-neutral-500 text-xs font-black uppercase tracking-[0.2em] mt-1">HOLISTIC PCOS ROADMAP // STORYBRAND</p>
@@ -224,24 +217,24 @@
                             <div class="content-layer p-8 space-y-4">
                                 <div class="inline-block px-3 py-1 bg-gradient-to-r from-cyan-400 to-emerald-400 text-charcoal text-[9px] font-black uppercase rounded-full">Paid Ad</div>
                                 <h3 class="text-charcoal text-base font-black leading-tight">11. 90-Day "Soil" Plan</h3>
-                                <p class="text-neutral-600 text-xs leading-relaxed">Giving the Hero a clear, actionable plan. Improving egg quality and hormonal balance for 3 months before starting clinical treatment.</p>
+                                <p class="text-neutral-600 text-xs leading-relaxed">The StoryBrand "Plan." Actionable steps to improve egg quality before treatment starts.</p>
                             </div>
                         </div>
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">12. Insulin & Ovulation</h3><p class="text-neutral-600 text-[11px] leading-relaxed">Explaining the metabolic foundation of PCOS and how dietary discipline directly impacts the frequency of ovulation.</p></div></div>
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">13. The Zinc Switch</h3><p class="text-neutral-600 text-[11px] leading-relaxed">Technical research from the PCOS guide on how zinc maturity in the follicular fluid determines the final success of the egg.</p></div></div>
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">14. Caffeine Limits</h3><p class="text-neutral-600 text-[11px] leading-relaxed">Evidence-based advice on caffeine intake and its impact on uterine blood flow during the critical conception window.</p></div></div>
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">15. Movement Strategy</h3><p class="text-neutral-600 text-[11px] leading-relaxed">Why resistance training outperforms cardio for insulin resistance. Creating a technical lifestyle guide for the Hero's success.</p></div></div>
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">16. Sleep Power</h3><p class="text-neutral-600 text-[11px] leading-relaxed">The link between melatonin and egg quality. Restoring the body’s circadian rhythm as a primary fertility intervention.</p></div></div>
-                        <div class="liquid-card p-8 border-blue-200"><div class="content-layer"><h3 class="text-blue-500 font-black text-sm mb-2 italic">17. Hydration & Mucus</h3><p class="text-neutral-500 text-[11px] leading-relaxed">Liquid Glass Theme. Understanding the technical necessity of pure hydration for cervical fluid and egg transport quality.</p></div></div>
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">18. Gut Health Clearance</h3><p class="text-neutral-600 text-[11px] leading-relaxed">The estrobolome's role in clearing hormones. How a healthy gut prevents the oestrogen dominance found in PCOS patients.</p></div></div>
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">19. Magnesium Mineral</h3><p class="text-neutral-600 text-[11px] leading-relaxed">Using specific magnesium formats to relax the nervous system and support early uterine attachment stability.</p></div></div>
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">20. Cortisol Control</h3><p class="text-neutral-600 text-[11px] leading-relaxed">Managing the "Pretoria Hustle." How high cortisol blocks progesterone and shuts down the fertile window.</p></div></div>
+                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">12. Insulin & Ovulation</h3><p class="text-neutral-600 text-[11px] leading-relaxed">Explaining the metabolic link between PCOS and dietary discipline for success.</p></div></div>
+                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">13. The Zinc Switch</h3><p class="text-neutral-600 text-[11px] leading-relaxed">Technical research on how zinc maturity impacts the follicular fluid and egg success.</p></div></div>
+                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">14. Caffeine Limits</h3><p class="text-neutral-600 text-[11px] leading-relaxed">Evidence-based advice on intake and uterine blood flow during the critical window.</p></div></div>
+                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">15. Movement Strategy</h3><p class="text-neutral-600 text-[11px] leading-relaxed">Why resistance training beats heavy cardio for insulin resistance and hormonal balance.</p></div></div>
+                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">16. Sleep Power</h3><p class="text-neutral-600 text-[11px] leading-relaxed">The link between melatonin and egg quality. Restoring rhythm as a primary intervention.</p></div></div>
+                        <div class="liquid-card p-8 border-blue-300"><div class="content-layer"><h3 class="text-blue-500 font-black text-sm mb-2 italic">17. Hydration & Mucus</h3><p class="text-neutral-500 text-[11px] leading-relaxed">The technical necessity of pure hydration for cervical fluid and transport quality.</p></div></div>
+                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">18. Gut Health Clearance</h3><p class="text-neutral-600 text-[11px] leading-relaxed">Estrobolome's role in clearing excess oestrogen to avoid PCOS hormone dominance.</p></div></div>
+                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">19. Magnesium Mineral</h3><p class="text-neutral-600 text-[11px] leading-relaxed">Using specific magnesium to relax the system and support early pregnancy stability.</p></div></div>
+                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">20. Cortisol Control</h3><p class="text-neutral-600 text-[11px] leading-relaxed">Managing the "Pretoria Hustle." How adrenaline peaks disrupt delicate ovulation.</p></div></div>
                     </div>
                 </section>
 
                 <section>
                     <div class="mb-12 flex items-center gap-6">
-                        <div class="h-12 w-1.5 bg-blue-400 rounded-full"></div>
+                        <div class="h-12 w-1.5 bg-blue-400 rounded-full shadow-lg shadow-blue-400/20"></div>
                         <div>
                             <h2 class="text-4xl font-bold text-charcoal tracking-tight">The Safe Harbour</h2>
                             <p class="text-neutral-500 text-xs font-black uppercase tracking-[0.2em] mt-1">LOCAL AUTHORITY // MEDICLINIC KLOOF</p>
@@ -252,81 +245,53 @@
                             <div class="content-layer p-8 space-y-4">
                                 <div class="inline-block px-3 py-1 bg-gradient-to-r from-cyan-400 to-emerald-400 text-charcoal text-[9px] font-black uppercase rounded-full">Paid Ad</div>
                                 <h3 class="text-charcoal text-base font-black leading-tight">21. Privacy Focus</h3>
-                                <p class="text-neutral-600 text-xs leading-relaxed">Addressing the internal fear of confidentiality. Positioning the Erasmuskloof location as a private, high-end sanctuary.</p>
+                                <p class="text-neutral-600 text-xs leading-relaxed">Addressing the internal fear of confidentiality. Positioning the practice as a sanctuary.</p>
                             </div>
                         </div>
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">22. Meet Dr Dries</h3><p class="text-neutral-500 text-[11px] leading-relaxed">The human Guide. Connecting Mark Schaefer’s "Known" principle with professional empathy and clinical authority.</p></div></div>
+                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">22. Meet Dr Dries</h3><p class="text-neutral-500 text-[11px] leading-relaxed">Connecting Mark Schaefer’s "Known" principle with professional clinical authority.</p></div></div>
                         <div class="liquid-card border-emerald-400/40 bg-emerald-50/20">
                             <div class="content-layer p-8 space-y-4">
                                 <div class="inline-block px-3 py-1 bg-gradient-to-r from-cyan-400 to-emerald-400 text-charcoal text-[9px] font-black uppercase rounded-full">Paid Ad</div>
                                 <h3 class="text-charcoal text-base font-black leading-tight">23. Pretoria Authority</h3>
-                                <p class="text-neutral-600 text-xs leading-relaxed">The "Known" expert for Pretoria East. Building trust through local proximity and community presence.</p>
+                                <p class="text-neutral-600 text-xs leading-relaxed">The expert for Pretoria East. Trust through local proximity and technical excellence.</p>
                             </div>
                         </div>
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">24. Jochemus St Guide</h3><p class="text-neutral-500 text-[11px] leading-relaxed">Practical service-led content. Maps, parking, and logistics to make the Hero’s first step as frictionless as possible.</p></div></div>
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">25. Advanced Tech</h3><p class="text-neutral-500 text-[11px] leading-relaxed">Technical Excellence. High-resolution diagnostics and the Mediclinic Kloof lab infrastructure as proof of competency.</p></div></div>
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">26. Facility Tour</h3><p class="text-neutral-500 text-[11px] leading-relaxed">Social Proof. Visualising the clinic as a warm yet technically advanced space where miracles happen daily.</p></div></div>
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">27. Emergency Net</h3><p class="text-neutral-500 text-[11px] leading-relaxed">Peace of mind. The advantage of being integrated with a top-tier hospital for 24/7 care throughout the journey.</p></div></div>
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">28. Meet the Team</h3><p class="text-neutral-500 text-[11px] leading-relaxed">Cialdini’s "Liking" principle. Introducing the friendly faces of admin and nursing to build rapport early.</p></div></div>
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">29. Specialist Gynae</h3><p class="text-neutral-500 text-[11px] leading-relaxed">Differentiating general care from specialist fertility expertise. Establishing a higher tier of Authority.</p></div></div>
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">30. Sanctuary</h3><p class="text-neutral-500 text-[11px] leading-relaxed">Positioning the physical practice as a safe harbour away from the noise and emotional toll of the struggle.</p></div></div>
+                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">24. Practical Guide</h3><p class="text-neutral-500 text-[11px] leading-relaxed">Practical logistics—parking and labs. Removing friction for the Hero’s first step.</p></div></div>
+                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">25. Advanced Tech</h3><p class="text-neutral-500 text-[11px] leading-relaxed">Technical excellence and the lab infrastructure as proof of competency and success.</p></div></div>
+                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">26. Facility Tour</h3><p class="text-neutral-500 text-[11px] leading-relaxed">Social Proof. Visualising the clinic as a warm space where technical miracles begin.</p></div></div>
+                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">27. Emergency Net</h3><p class="text-neutral-500 text-[11px] leading-relaxed">The technical advantage of 24/7 hospital infrastructure for high-risk fertility care.</p></div></div>
+                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">28. Meet the Team</h3><p class="text-neutral-500 text-[11px] leading-relaxed">Liking principle. Introducing friendly faces to build empathy and rapport early.</p></div></div>
+                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">29. Specialist Gynae</h3><p class="text-neutral-600 text-[11px] leading-relaxed">Differentiating routine care from specialised expert success. Higher tier of Authority.</p></div></div>
+                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">30. Sanctuary</h3><p class="text-neutral-600 text-[11px] leading-relaxed">Positioning the physical practice as a calm refuge away from the noise of infertility.</p></div></div>
                     </div>
                 </section>
             </div>
 
-            <!-- Page 3: Villains + Success + Footer -->
-            <div class="mb-12 break-after-page">
-                <section class="mb-32">
+            <!-- Page 3: Footer Anchored -->
+            <div class="page-group space-y-24">
+                <section>
                     <div class="mb-12 flex items-center gap-6">
-                        <div class="h-12 w-1.5 bg-blue-400 rounded-full"></div>
-                        <div>
-                            <h2 class="text-4xl font-bold text-charcoal tracking-tight">Defeating the Villains</h2>
-                            <p class="text-neutral-500 text-xs font-black uppercase tracking-[0.2em] mt-1">ENVIRONMENTAL & OBSTACLE REMOVAL</p>
-                        </div>
-                    </div>
-                    <div class="grid grid-cols-1 md:grid-cols-5 gap-6">
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">31. The Plastic Villain</h3><p class="text-neutral-500 text-[11px] leading-relaxed">Identifying BPA and phthalates as endocrine disruptors that directly mimic oestrogen and block conception.</p></div></div>
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">32. Household Toxins</h3><p class="text-neutral-500 text-[11px] leading-relaxed">The Xenoestrogen guide. How to defeat invisible enemies in laundry detergents and surface cleaners at home.</p></div></div>
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">33. Organic Choices</h3><p class="text-neutral-500 text-[11px] leading-relaxed">Practical "Dirty Dozen" advice for Pretoria families. Choosing pesticide-free foods to protect follicular health.</p></div></div>
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">34. Mercury & Seafood</h3><p class="text-neutral-500 text-[11px] leading-relaxed">Protecting the Hero and future baby from neurotoxins in the seafood supply chain. Identifying safe choices.</p></div></div>
-                        <div class="liquid-card p-8 border-blue-200"><div class="content-layer"><h3 class="text-blue-500 font-black text-sm mb-2 italic">35. Water Purity</h3><p class="text-neutral-500 text-[11px] leading-relaxed">Liquid Glass Theme. The impact of microplastics and heavy metals on hormonal messaging and sperm quality.</p></div></div>
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">36. Air Detoxification</h3><p class="text-neutral-500 text-[11px] leading-relaxed">Using indoor greenery to remove VOCs and creating a breathable "Sanctuary" for the Hero to rest in.</p></div></div>
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">37. BPA-Free Kitchen</h3><p class="text-neutral-500 text-[11px] leading-relaxed">Everyday wins. Swapping to glass and stainless steel storage to prevent plastic leaching into the Hero’s system.</p></div></div>
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">38. Managing PCOS Acne</h3><p class="text-neutral-500 text-[11px] leading-relaxed">The external "Success" state. How clean living and hormonal balance show up as glowing, healthy skin.</p></div></div>
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">39. Liver Love</h3><p class="text-neutral-500 text-[11px] leading-relaxed">Supporting the body’s natural clearance of PCOS hormone clusters through targeted nutritional support.</p></div></div>
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">40. Fragrance-Free Swap</h3><p class="text-neutral-500 text-[11px] leading-relaxed">Removing synthetic musks that contribute to reproductive toxicity and persistent "Failure" cycles.</p></div></div>
-                    </div>
-                </section>
-
-                <section class="mb-32">
-                    <div class="mb-12 flex items-center gap-6">
-                        <div class="h-12 w-1.5 bg-pink-400 rounded-full"></div>
+                        <div class="h-12 w-1.5 bg-pink-400 rounded-full shadow-lg shadow-pink-400/20"></div>
                         <div>
                             <h2 class="text-4xl font-bold text-charcoal tracking-tight">Visualising Success</h2>
                             <p class="text-neutral-500 text-xs font-black uppercase tracking-[0.2em] mt-1">HOPE & RESULT PILLAR // THE CLIMAX</p>
                         </div>
                     </div>
                     <div class="grid grid-cols-1 md:grid-cols-5 gap-6">
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">41. 8-Week Heartbeat</h3><p class="text-neutral-500 text-[11px] leading-relaxed">The first visual proof of life. Using technical high-res diagnostics to provide profound emotional relief to the Hero.</p></div></div>
+                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">41. 8-Week Heartbeat</h3><p class="text-neutral-500 text-[11px] leading-relaxed">First proof of life. High-res diagnostics providing profound emotional relief to the Hero.</p></div></div>
                         <div class="liquid-card border-emerald-400/40 bg-emerald-50/20">
                             <div class="content-layer p-8 space-y-4">
-                                <div class="inline-block px-3 py-1 bg-gradient-to-r from-cyan-400 to-emerald-400 text-charcoal text-[9px] font-black uppercase rounded-full">Paid Ad</div>
+                                <div class="inline-block px-3 py-1 bg-gradient-to-r from-cyan-400 to-emerald-400 text-charcoal text-[9px] font-black uppercase rounded-full">Paid Growth</div>
                                 <h3 class="text-charcoal text-base font-black leading-tight">42. 20-Week Scan</h3>
-                                <p class="text-neutral-600 text-xs leading-relaxed">The Climax. Visualising the ultimate success of parenthood through expert clinical partnership and technical excellence.</p>
+                                <p class="text-neutral-600 text-xs leading-relaxed">Visualising the ultimate success of parenthood through clinical partnership.</p>
                             </div>
                         </div>
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">43. Moreleta Walks</h3><p class="text-neutral-500 text-[11px] leading-relaxed">Integrating the lifestyle plan into pregnancy. Keeping the Hero healthy while they wait for the final delivery milestone.</p></div></div>
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">44. Delivery Bag List</h3><p class="text-neutral-500 text-[11px] leading-relaxed">Practical preparation for the victory state at Mediclinic Kloof. A technical checklist for the Hero’s arrival.</p></div></div>
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">45. High-Risk Reassurance</h3><p class="text-neutral-500 text-[11px] leading-relaxed">Avoiding failure through advanced monitoring. Providing technical safety for complex pregnancy journeys.</p></div></div>
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">46. Fourth Trimester</h3><p class="text-neutral-500 text-[11px] leading-relaxed">Success beyond birth. The Guide stays with the Hero to manage postpartum recovery and hormonal resets.</p></div></div>
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">47. Double Joy (Twins)</h3><p class="text-neutral-500 text-[11px] leading-relaxed">Specialized success. How Dr Potgieter manages the technical complexity and safety of multiple birth outcomes.</p></div></div>
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">48. Iron & Energy</h3><p class="text-neutral-500 text-[11px] leading-relaxed">Late-stage wellness. Ensuring the Hero has the physical capacity for delivery through specialized micronutrient management.</p></div></div>
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">49. Your Birth Voice</h3><p class="text-neutral-500 text-[11px] leading-relaxed">Empowering the patient to stay the Hero in the delivery room, working alongside the Guide for a safe outcome.</p></div></div>
-                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">50. Legacy Families</h3><p class="text-neutral-500 text-[11px] leading-relaxed">The final goal. Celebrating the growing community of families built through technical excellence and caring partnership.</p></div></div>
+                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">43. Moreleta Walks</h3><p class="text-neutral-500 text-[11px] leading-relaxed">Integrating the plan into pregnancy. Keeping the Hero healthy while they wait for delivery.</p></div></div>
+                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">44. Delivery Bag List</h3><p class="text-neutral-500 text-[11px] leading-relaxed">Practical technical preparation for the victory state at Mediclinic Kloof.</p></div></div>
+                        <div class="liquid-card p-8"><div class="content-layer"><h3 class="text-charcoal font-bold text-sm mb-2">50. Legacy Families</h3><p class="text-neutral-500 text-[11px] leading-relaxed">The final goal. Families built through Technical Excellence and Strategic Vision.</p></div></div>
                     </div>
                 </section>
 
-                <!-- Prime Design Footer -->
                 <footer class="liquid-card p-12 md:p-24 flex flex-col md:flex-row justify-between items-center gap-16">
                     <div class="content-layer space-y-8 text-center md:text-left">
                         <div class="space-y-4">
@@ -334,7 +299,7 @@
                             <div class="h-1.5 w-20 bg-emerald-400 rounded-full mb-4"></div>
                             <h4 class="text-charcoal font-black text-4xl md:text-5xl uppercase tracking-tighter leading-[0.85]">
                                 Strategic Vision. <br>
-                                <span class="animate-shimmer">Technical Excellence.</span>
+                                <span class="shimmer-text">Technical Excellence.</span>
                             </h4>
                         </div>
                         <div class="flex flex-wrap justify-center md:justify-start gap-3">
@@ -358,10 +323,7 @@
         function generatePDF() {
             const element = document.getElementById('strategy-content');
             const btn = document.getElementById('pdf-button');
-            
-            // Temporary hide for clean capture
             btn.style.opacity = '0';
-            
             const opt = {
                 margin: [0.1, 0.1],
                 filename: 'PrimeDesign_Strategy_DrPotgieter.pdf',
@@ -377,7 +339,6 @@
                 jsPDF: { unit: 'in', format: 'a4', orientation: 'landscape', compress: true },
                 pagebreak: { mode: ['avoid-all', 'css', 'legacy'] }
             };
-
             html2pdf().set(opt).from(element).save().then(() => {
                 btn.style.opacity = '1';
             });
